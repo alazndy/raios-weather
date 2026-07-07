@@ -1,5 +1,5 @@
-name: "raios-weather"
+name: "kaira-weather"
 category: "tools"
-stack: unknown
-github: null
+stack: "Python 3.10+"
+github: "https://github.com/alazndy/raios-weather"
 status: active

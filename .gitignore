@@ -1,0 +1,4 @@
+.env
+.raios-weather-cache.json
+venv/
+__pycache__/

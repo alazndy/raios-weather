@@ -1,0 +1,47 @@
+[extension]
+name = "kaira-weather"
+version = "1.0.0"
+description = "Current weather summary for R-AI-OS"
+entry = "code/main.py"
+
+[[commands]]
+name = "status"
+kind = "run"
+description = "Show the current weather summary"
+args = ["status"]
+
+[[commands]]
+name = "refresh"
+kind = "run"
+description = "Refresh the cached weather snapshot"
+args = ["refresh"]
+
+[[commands]]
+name = "details"
+kind = "run"
+description = "Show detailed weather output"
+args = ["details"]
+
+[[config_schema]]
+key = "weather_location"
+label = "Location"
+type = "string"
+description = "City or query for wttr.in, e.g. Istanbul, London, New York"
+
+[[config_schema]]
+key = "weather_units"
+label = "Units"
+type = "string"
+description = "metric or imperial"
+
+[[config_schema]]
+key = "weather_lang"
+label = "Language"
+type = "string"
+description = "Language code for weather text, e.g. en or tr"
+
+[[schedules]]
+name = "refresh-cache"
+cron = "0 * * * *"
+command = "refresh"
+description = "Refresh the weather cache every hour"
